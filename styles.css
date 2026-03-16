@@ -1,0 +1,49 @@
+.container {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: green; /* exercício 1 */
+    color: black; /* exercício 6 */
+}
+
+/* exercício 2 */
+.cabecalho {
+    background-color: #FFD700;
+    text-align: center;
+}
+
+/* exercício 3 - título principal */
+.cabecalho p:first-child {
+    color: blue;
+    font-weight: bold;
+    font-size: 32px;
+}
+
+/* exercício 4 - subtítulo */
+.cabecalho p:nth-child(2) {
+    color: darkred;
+}
+
+/* exercício 5 e 7 */
+.conteudo {
+    background-color: #f2f2f2;
+    color: darkgreen;
+}
+
+/* desafio */
+.conteudo p {
+    color: #E4005A;
+    font-size: 42px;
+}
+
+/* desafio plus */
+.conteudo p:nth-child(3) {
+    color: purple;
+    vertical-align: sub;
+}
+
+/* desafio plus 2 */
+@media (max-width: 480px) {
+    .container {
+        background-color: #ADD8E6;
+    }
+}
